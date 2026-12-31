@@ -34,6 +34,7 @@ nav{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:20px;font-size:15px}
 .topo time{color:var(--ink2);font-size:15px;white-space:nowrap}
 dl{display:grid;grid-template-columns:210px minmax(0,1fr);gap:8px 18px;margin:0}
 dt{font-weight:600}dd{margin:0}
+.lista{margin:22px 0 20px}
 .so-pdf{display:none}
 @media (max-width:640px){.proj{grid-template-columns:1fr}.topo{flex-direction:column}dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:10px}h1{font-size:27px}}
 @page{size:A4;margin:14mm 16mm}
@@ -42,7 +43,7 @@ body{background:#fff;font-size:9.2pt;line-height:1.33}main{max-width:none;paddin
 h1{font-size:18pt}h2{font-size:12pt;margin:12pt 0 6pt;padding-bottom:2pt;break-after:avoid}h3{font-size:10pt}
 .papel{font-size:10.5pt;margin-bottom:4pt}.links{margin-bottom:6pt;gap:2pt 12pt}p{margin-bottom:4pt}
 .meta,.topo time{font-size:9pt}ul{margin-top:2pt;padding-left:13pt}li{margin-bottom:1.5pt}
-nav,.btn,.proj img{display:none}.so-pdf{display:inline}
+nav,.btn,.proj img,.temas{display:none}.lista{margin:8pt 0}.so-pdf{display:inline}
 .proj{display:block;border:0;padding:0;margin:0 0 7pt;break-inside:avoid}.item{margin:0 0 7pt;break-inside:avoid}
 dl{grid-template-columns:150pt minmax(0,1fr);gap:2pt 10pt}a{text-decoration:none}
 }
@@ -61,13 +62,76 @@ dl{grid-template-columns:150pt minmax(0,1fr);gap:2pt 10pt}a{text-decoration:none
 <a href="https://www.udemy.com/user/francisco-fernando-roberto-pereira/">Udemy</a>
 <a class="so-pdf" href="https://proffranciscofernando.github.io/curriculo/">proffranciscofernando.github.io/curriculo</a>
 </div>
-<p>Doutor pela University of Cambridge, com pós-graduação em Ciência de Dados e Analytics pela PUC-Rio. Professor efetivo da UFPE, em licença até julho de 2028. Trabalho com coleta, tratamento e análise de dados públicos, construção de indicadores e painéis, e métodos de avaliação.</p>
+<p>Doutor pela University of Cambridge, com pós-graduação em Ciência de Dados e Analytics pela PUC-Rio. Professor efetivo da UFPE, em licença até julho de 2028. Trabalho com coleta, tratamento e análise de dados públicos, construção de indicadores e painéis, e métodos de avaliação. Os projetos com indicadores de CT&amp;I estão em <a href="#producao-tecnica">Produção técnica</a>.</p>
 <a class="btn" href="curriculo.pdf">Baixar em PDF</a>
-<nav aria-label="Seções"><a href="#temas">Temas</a><a href="#projetos">Projetos</a><a href="#lia">LIA Labs</a><a href="#formacao">Formação</a><a href="#experiencia">Experiência</a><a href="#consultoria">Consultoria</a><a href="#producao">Produção</a><a href="#ferramentas">Ferramentas</a></nav>
+<nav aria-label="Seções"><a href="#formacao">Formação</a><a href="#empreendedorismo">Empreendedorismo</a><a href="#experiencia">Experiência profissional</a><a href="#consultoria">Consultoria</a><a href="#docencia">Docência</a><a href="#pesquisa">Pesquisa</a><a href="#producao-tecnica">Produção técnica</a><a href="#producao-cientifica">Produção científica</a><a href="#ferramentas">Ferramentas</a></nav>
 </header>
 
-<h2 id="temas">Temas e onde ver</h2>
-<dl>
+<h2 id="formacao">Formação acadêmica</h2>
+<div class="item"><div class="topo"><h3>Pós-graduação em Ciência de Dados e Analytics, PUC-Rio</h3><time>2023 a 2024</time></div>
+<p class="meta">Python, análise exploratória, aprendizado de máquina, engenharia de IA, bancos de dados, SQL e gestão de projetos.</p></div>
+<div class="item"><div class="topo"><h3>Doutorado em Ciência dos Materiais e Metalurgia, University of Cambridge</h3><time>2015 a 2019</time></div>
+<p class="meta">Corpus Christi College, Reino Unido. Planejamento de experimentos, modelagem computacional, estatística e otimização. <a href="https://doi.org/10.17863/CAM.37445">Tese</a></p></div>
+<div class="item"><div class="topo"><h3>Mestrado em Engenharia Mecânica, UFCG</h3><time>2013 a 2014</time></div>
+<p class="meta">Dissertação: <a href="https://bdtd.ufcg.edu.br/jspui/handle/riufcg/504">Fabricação e testes de parafusos de ligas com memória de forma do sistema NiTi</a></p></div>
+<div class="item"><div class="topo"><h3>Graduação em Engenharia Mecânica, UFCG</h3><time>2007 a 2012</time></div>
+<p class="meta">Intercâmbio e estágio na University of Kentucky, Estados Unidos, de agosto a dezembro de 2011.</p></div>
+
+<h2 id="empreendedorismo">Empreendedorismo</h2>
+<div class="item"><div class="topo"><h3>Fundador e pesquisador, LIA Labs</h3><time>jan. 2026 até hoje</time></div>
+<p class="meta">Empresa que pesquisa e desenvolve IA para aprendizagem. Respondo pela pesquisa, pelos dados e pelo desenvolvimento.</p></div>
+<div class="item"><div class="topo"><h3>Plataforma de cursos, <a href="https://lialabs.ai">lialabs.ai</a></h3><time>no ar desde jan. 2026</time></div>
+<ul><li>Transforma um tema em um curso com vídeos abertos do YouTube, questionários e um tutor que ajuda a raciocinar sem entregar a resposta.</li>
+<li>Pipeline de dados: ementa, busca de candidatos, metadados e transcrições, avaliação de cada vídeo por IA e montagem do curso. Origem, custo e resultado de cada avaliação ficam registrados.</li></ul></div>
+<div class="item"><div class="topo"><h3>Pesquisa em avaliação e medição</h3><time>2026</time></div>
+<ul><li>Como saber se um vídeo ensina bem quando não há gabarito: 432 pares de aula e vídeo avaliados, 372 casos rotulados e 11 cursos completos, comparados com duas referências independentes.</li>
+<li>Um modelo de baixo custo que lê transcrições concordou com a referência em relevância (kappa de 0,80, em 467 pares), por menos de US$ 0,001 por vídeo. <a href="https://github.com/proffranciscofernando/cheap-signals-under-pressure">Relatório técnico</a></li>
+<li>Reanálise da base pública VLEngagement, de Bulathwela e coautores, com 11.548 videoaulas.</li>
+<li>Letramento em IA: quando a IA ajuda a aprender. Artigo em revisão.</li></ul></div>
+<div class="item"><div class="topo"><h3><a href="https://lialabs.ai/professores">LIA Professores</a></h3><time>em desenvolvimento</time></div>
+<ul><li>Organiza o material da disciplina por semana e prepara aulas interativas, listas e provas. O professor revisa e aprova tudo.</li></ul></div>
+<div class="item"><div class="topo"><h3><a href="https://lialabs.ai/empresas">LIA Empresas</a></h3><time>em desenvolvimento</time></div>
+<ul><li>Criação e atualização de treinamentos, para quem vende cursos e para quem treina a própria equipe.</li></ul></div>
+<div class="item"><div class="topo"><h3>Análise de demanda</h3><time>dez. 2026</time></div>
+<ul><li>Volume de busca de cerca de 275 termos no Google e interesse no YouTube, para escolher os cursos do catálogo.</li></ul></div>
+
+<h2 id="experiencia">Experiência profissional</h2>
+<div class="item"><div class="topo"><h3>Engenheiro de IA, Progress Rail (grupo Caterpillar)</h3><time>jul. 2025 a ago. 2026</time></div>
+<p class="meta">Sistemas de IA para manutenção, peças e engenharia ferroviária. Os projetos são confidenciais e aparecem aqui de forma geral.</p>
+<ul><li><b>Análise de confiabilidade de locomotivas:</b> perguntas em linguagem natural sobre uma base de falhas de grande porte. Ingestão incremental, contagens e limites calculados por código, e não pelo modelo, e testes automatizados com casos de referência.</li>
+<li><b>Catálogo de peças:</b> assistente com vários agentes que consulta catálogos, boletins de manutenção e avisos de mudança de engenharia, e cruza o resultado com o estoque. Quando o pedido é ambíguo, pergunta antes de responder.</li>
+<li><b>Estoque e logística:</b> assistente configurável para diferentes áreas, com o conhecimento de cada uma isolado e validação das consultas geradas em várias etapas.</li>
+<li><b>Rastreabilidade de requisitos:</b> ambiente que liga requisitos de produto, documentos de arquitetura e código, e aponta onde deixaram de concordar.</li>
+<li><b>Pesquisa e desenvolvimento:</b> relatórios internos, de circulação restrita, sobre arquiteturas de raciocínio para modelos de linguagem com conhecimento de domínio, com avaliação comparativa.</li>
+<li><b>Capacitação:</b> oficinas de uso responsável de IA para equipes e gestores.</li></ul></div>
+
+<h2 id="consultoria">Consultoria</h2>
+<div class="item"><div class="topo"><h3>APM Terminals</h3><time>ago. 2026 até hoje</time></div>
+<p class="meta">Desenvolvimento e manutenção de um assistente inteligente para diagnóstico de falhas em veículos pesados</p>
+<ul><li><b>Definição do problema:</b> o assistente guia o técnico na investigação da falha, um teste por vez, com o ponto de medição e o resultado esperado. Não dá um diagnóstico automático.</li>
+<li><b>Testes com IA:</b> comparação de sete modelos de visão na leitura de um diagrama, contra referência humana. A leitura automática ainda perdia conexões, e o projeto passou a usar planilhas de caminhos.</li>
+<li><b>Base de dados:</b> planilhas dos sistemas pneumático e elétrico e códigos de falha do fabricante reunidos em uma base estruturada, com relatório de problemas nos dados.</li>
+<li><b>Implantação:</b> assistente por mensagens no celular, em português e inglês, com ambiente de teste separado e acesso só à base técnica.</li>
+<li><b>Manutenção:</b> o técnico envia comentários por texto ou voz, e cada um vira um item de correção. Daí vieram roteiros de teste mais claros e a opção de voltar um passo.</li></ul></div>
+
+<h2 id="docencia">Docência</h2>
+<div class="item"><div class="topo"><h3>Professor de Engenharia Mecânica, UFPE</h3><time>dez. 2020 até hoje (em licença)</time></div>
+<ul><li><b>Introdução à Inteligência Artificial:</b> conceitos, aplicações na engenharia e uso responsável.</li>
+<li><b>Machine Learning:</b> preparação de dados, treino, validação e comparação de modelos, até redes neurais.</li>
+<li><b>Modelos de linguagem (LLM):</b> como funcionam e como usá-los em aplicações.</li>
+<li><b>Programação:</b> Python para análise de dados, com projetos em notebooks e GitHub.</li>
+<li><b>Engenharia:</b> elementos de máquinas, desenho de máquinas e projeto mecânico.</li>
+<li><b>IA no currículo:</b> contribuí para introduzir IA e ciência de dados no curso, na coliderança da reforma curricular, e produzi material didático aberto de <a href="https://github.com/proffranciscofernando/introduction-to-data-science">ciência de dados</a> e <a href="https://github.com/proffranciscofernando/introduction-to-deep-learning">redes neurais</a>.</li>
+<li><b>Orientação:</b> trabalhos de conclusão de curso e projetos de graduação.</li></ul></div>
+<div class="item"><div class="topo"><h3>Instrutor de cursos on-line, <a href="https://www.udemy.com/user/francisco-fernando-roberto-pereira/">Udemy</a></h3></div>
+<ul><li>3 cursos publicados, 917 alunos e nota média de 4,7 em 29 avaliações (dez. 2026).</li></ul></div>
+
+<h2 id="pesquisa">Pesquisa</h2>
+<div class="item"><div class="topo"><h3>Pós-doutorado, Universidade de São Paulo</h3><time>jan. a dez. 2020</time></div>
+<ul><li>Experimentos, modelagem computacional e análise de dados de dispositivos ultrassônicos.</li></ul></div>
+
+<h2 id="producao-tecnica">Produção técnica</h2>
+<dl class="temas">
 <dt>Orçamento público</dt><dd>Gasto dos estados em ciência e tecnologia, no <a href="https://proffranciscofernando.github.io/painel-cti-nordeste/">Painel de CT&amp;I do Nordeste</a></dd>
 <dt>Bibliometria e cientometria</dt><dd>Produção, coautoria internacional e especialização por área, no <a href="https://proffranciscofernando.github.io/painel-cti-nordeste/">mesmo painel</a></dd>
 <dt>Manual de Frascati</dt><dd>Artigos separados por <a href="https://proffranciscofernando.github.io/frascati-llm-nordeste/">tipo de pesquisa</a></dd>
@@ -75,8 +139,7 @@ dl{grid-template-columns:150pt minmax(0,1fr);gap:2pt 10pt}a{text-decoration:none
 <dt>Grandes bases públicas</dt><dd>81 milhões de inscrições no <a href="https://proffranciscofernando.github.io/enem-dados-abertos/">ENEM em dados abertos</a></dd>
 <dt>SQL e aprendizado de máquina</dt><dd><a href="https://proffranciscofernando.github.io/aerogerador-scada/">Energia perdida por um aerogerador</a></dd>
 </dl>
-
-<h2 id="projetos">Projetos com dados e código abertos</h2>
+<div class="lista">
 <article class="proj"><img src="img/painel-cti-nordeste.jpg" width="1120" height="700" alt="Tela do Painel de CT&amp;I do Nordeste"><div>
 <div class="topo"><h3><a href="https://proffranciscofernando.github.io/painel-cti-nordeste/">Painel de CT&amp;I do Nordeste</a></h3><time>dez. 2026</time></div>
 <p class="meta">Projeto independente · <a href="https://github.com/proffranciscofernando/painel-cti-nordeste">código</a></p>
@@ -111,62 +174,12 @@ dl{grid-template-columns:150pt minmax(0,1fr);gap:2pt 10pt}a{text-decoration:none
 <p class="meta">Refaz os três projetos da pós-graduação na PUC-Rio · <a href="https://github.com/proffranciscofernando/aerogerador-scada">código</a></p>
 <ul><li>Um ano de medições a cada 10 minutos: banco em SQL, análise de perdas e paradas, e modelo de aprendizado de máquina testado em meses futuros.</li>
 <li>A revisão corrigiu erros das versões originais e mostrou que o modelo não supera a curva do fabricante.</li></ul></div></article>
+</div>
+<div class="item"><div class="topo"><h3>Relatório técnico</h3><time>2026</time></div>
+<ul><li>Roberto-Pereira, F. F. (2026). <a href="https://github.com/proffranciscofernando/cheap-signals-under-pressure">Cheap signals under pressure: validity and robustness of low-cost LLM judge signals without ground truth</a>. Relatório técnico, LIA Labs.</li></ul></div>
 
-<h2 id="lia">LIA Labs</h2>
-<p>Empresa que fundei em janeiro de 2026. Pesquisa e desenvolve IA para aprendizagem. Respondo pela pesquisa, pelos dados e pelo desenvolvimento.</p>
-<div class="item"><div class="topo"><h3>Plataforma de cursos, <a href="https://lialabs.ai">lialabs.ai</a></h3><time>no ar desde jan. 2026</time></div>
-<ul><li>Transforma um tema em um curso com vídeos abertos do YouTube, questionários e um tutor que ajuda a raciocinar sem entregar a resposta.</li>
-<li>Pipeline de dados: ementa, busca de candidatos, metadados e transcrições, avaliação de cada vídeo por IA e montagem do curso. Origem, custo e resultado de cada avaliação ficam registrados.</li></ul></div>
-<div class="item"><div class="topo"><h3>Pesquisa em avaliação e medição</h3><time>2026</time></div>
-<ul><li>Como saber se um vídeo ensina bem quando não há gabarito: 432 pares de aula e vídeo avaliados, 372 casos rotulados e 11 cursos completos, comparados com duas referências independentes.</li>
-<li>Um modelo de baixo custo que lê transcrições concordou com a referência em relevância (kappa de 0,80, em 467 pares), por menos de US$ 0,001 por vídeo. <a href="https://github.com/proffranciscofernando/cheap-signals-under-pressure">Relatório técnico</a></li>
-<li>Reanálise da base pública VLEngagement, de Bulathwela e coautores, com 11.548 videoaulas.</li>
-<li>Letramento em IA: quando a IA ajuda a aprender. Artigo em revisão.</li></ul></div>
-<div class="item"><div class="topo"><h3><a href="https://lialabs.ai/professores">LIA Professores</a></h3><time>em desenvolvimento</time></div>
-<ul><li>Organiza o material da disciplina por semana e prepara aulas interativas, listas e provas. O professor revisa e aprova tudo.</li></ul></div>
-<div class="item"><div class="topo"><h3><a href="https://lialabs.ai/empresas">LIA Empresas</a></h3><time>em desenvolvimento</time></div>
-<ul><li>Criação e atualização de treinamentos, para quem vende cursos e para quem treina a própria equipe.</li></ul></div>
-<div class="item"><div class="topo"><h3>Análise de demanda</h3><time>dez. 2026</time></div>
-<ul><li>Volume de busca de cerca de 275 termos no Google e interesse no YouTube, para escolher os cursos do catálogo.</li></ul></div>
-
-<h2 id="formacao">Formação acadêmica</h2>
-<div class="item"><div class="topo"><h3>Pós-graduação em Ciência de Dados e Analytics, PUC-Rio</h3><time>2023 a 2024</time></div>
-<p class="meta">Python, análise exploratória, aprendizado de máquina, engenharia de IA, bancos de dados, SQL e gestão de projetos.</p></div>
-<div class="item"><div class="topo"><h3>Doutorado em Ciência dos Materiais e Metalurgia, University of Cambridge</h3><time>2015 a 2019</time></div>
-<p class="meta">Corpus Christi College, Reino Unido. Planejamento de experimentos, modelagem computacional, estatística e otimização. <a href="https://doi.org/10.17863/CAM.37445">Tese</a></p></div>
-<div class="item"><div class="topo"><h3>Mestrado em Engenharia Mecânica, UFCG</h3><time>2013 a 2014</time></div>
-<p class="meta">Dissertação: <a href="https://bdtd.ufcg.edu.br/jspui/handle/riufcg/504">Fabricação e testes de parafusos de ligas com memória de forma do sistema NiTi</a></p></div>
-<div class="item"><div class="topo"><h3>Graduação em Engenharia Mecânica, UFCG</h3><time>2007 a 2012</time></div>
-<p class="meta">Intercâmbio e estágio na University of Kentucky, Estados Unidos, de agosto a dezembro de 2011.</p></div>
-
-<h2 id="experiencia">Experiência em pesquisa e atuação profissional</h2>
-<div class="item"><div class="topo"><h3>Fundador e pesquisador, <a href="https://lialabs.ai">LIA Labs</a></h3><time>jan. 2026 até hoje</time></div>
-<ul><li>Pesquisa, dados e desenvolvimento em três frentes: plataforma de cursos, professores e empresas. Detalhes na seção <a href="#lia">LIA Labs</a>.</li></ul></div>
-<div class="item"><div class="topo"><h3>Engenheiro de IA, Progress Rail (grupo Caterpillar)</h3><time>jul. 2025 a ago. 2026</time></div>
-<ul><li>Assistente de IA para análise de confiabilidade sobre uma base de dados de grande porte.</li>
-<li>Ingestão incremental, regras de cálculo verificáveis e testes automatizados.</li>
-<li>Oficinas de uso responsável de IA para equipes e gestores.</li></ul></div>
-<div class="item"><div class="topo"><h3>Professor de Engenharia Mecânica, UFPE</h3><time>dez. 2020 até hoje (em licença)</time></div>
-<ul><li>Ensino de engenharia e aprendizado de máquina, orientação de graduação e produção de material didático.</li>
-<li>Coliderança da reforma curricular do curso, com ciência de dados e letramento em IA.</li>
-<li>Documentação técnica para públicos acadêmico, industrial e geral.</li></ul></div>
-<div class="item"><div class="topo"><h3>Instrutor de cursos on-line, <a href="https://www.udemy.com/user/francisco-fernando-roberto-pereira/">Udemy</a></h3></div>
-<ul><li>3 cursos publicados, 917 alunos e nota média de 4,7 em 29 avaliações (dez. 2026).</li></ul></div>
-<div class="item"><div class="topo"><h3>Pós-doutorado, Universidade de São Paulo</h3><time>jan. a dez. 2020</time></div>
-<ul><li>Experimentos, modelagem computacional e análise de dados de dispositivos ultrassônicos.</li></ul></div>
-
-<h2 id="consultoria">Consultoria</h2>
-<div class="item"><div class="topo"><h3>APM Terminals</h3><time>ago. 2026 até hoje</time></div>
-<p class="meta">Desenvolvimento e manutenção de um assistente inteligente para diagnóstico de falhas em veículos pesados</p>
-<ul><li><b>Definição do problema:</b> o assistente guia o técnico na investigação da falha, um teste por vez, com o ponto de medição e o resultado esperado. Não dá um diagnóstico automático.</li>
-<li><b>Testes com IA:</b> comparação de sete modelos de visão na leitura de um diagrama, contra referência humana. A leitura automática ainda perdia conexões, e o projeto passou a usar planilhas de caminhos.</li>
-<li><b>Base de dados:</b> planilhas dos sistemas pneumático e elétrico e códigos de falha do fabricante reunidos em uma base estruturada, com relatório de problemas nos dados.</li>
-<li><b>Implantação:</b> assistente por mensagens no celular, em português e inglês, com ambiente de teste separado e acesso só à base técnica.</li>
-<li><b>Manutenção:</b> o técnico envia comentários por texto ou voz, e cada um vira um item de correção. Daí vieram roteiros de teste mais claros e a opção de voltar um passo.</li></ul></div>
-
-<h2 id="producao">Produção técnica e científica</h2>
+<h2 id="producao-cientifica">Produção científica</h2>
 <ul>
-<li>Roberto-Pereira, F. F. (2026). <a href="https://github.com/proffranciscofernando/cheap-signals-under-pressure">Cheap signals under pressure: validity and robustness of low-cost LLM judge signals without ground truth</a>. Relatório técnico, LIA Labs.</li>
 <li>Roberto-Pereira, F. F. (2026). When Does AI Help You Learn? A Cognitive-Reinforcement Framework for AI Literacy. Artigo em revisão no International Journal of Human-Computer Interaction.</li>
 <li>Roberto-Pereira, F. F., Campbell, J. E., Dean, J. e Clyne, T. W. (2019). <a href="https://doi.org/10.1016/j.mechmat.2019.04.007">Extraction of superelasticity parameter values from instrumented indentation via iterative FEM modelling</a>. Mechanics of Materials, 134, 143-152.</li>
 <li>Roberto Pereira, F. F. (2018). Livro sobre fabricação e ensaio de parafusos de liga com memória de forma. Novas Edições Acadêmicas.</li>
